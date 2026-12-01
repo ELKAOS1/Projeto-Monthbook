@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3B467C">
+    <title>Entrar | Monthbook</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="login-page">
+    <main class="login-panel">
+        <a class="login-brand" href="index.html" aria-label="Monthbook, página inicial">
+            <img src="img/download.png" alt="" class="login-logo">
+            <span>Monthbook</span>
+        </a>
+
+        <h1>Que bom ter você de volta.</h1>
+        <p class="login-intro">Entre para revisitar seus momentos.</p>
+
+        <!-- Atributo novalidate adicionado para desativar os balões padrão do navegador -->
+        <form id="login-form" class="login-form" novalidate>
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com">
+
+            <label for="password">Senha</label>
+            <div class="password-field">
+                <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Digite sua senha">
+                <button class="password-toggle" type="button" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+            </div>
+
+            <div class="login-options">
+                <label class="remember-option" for="remember">
+                    <input id="remember" name="remember" type="checkbox">
+                    <span>Manter conectado</span>
+                </label>
+                <a href="criarconta.html">Esqueceu a senha?</a>
+            </div>
+
+            <button class="login-submit" type="submit" href="pagina_inicial.html">Entrar</button>
+            <p id="login-message" class="login-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="signup-prompt">Ainda não tem uma conta? <a href="criarconta.html">Criar conta</a></p>
+        <a class="back-link" href="index.html">Voltar ao início</a>
+    </main>
+
+    <!-- Modal Customizado -->
+    <div id="custom-alert" class="alert-overlay hidden">
+        <div class="alert-box">
+            <h3 class="alert-title">Aviso</h3>
+            <p id="alert-message" class="alert-message">Mensagem do aviso aqui...</p>
+            <button id="alert-close-btn" class="alert-btn">Entendido</button>
+        </div>
+    </div>
+</body>
+</html>
